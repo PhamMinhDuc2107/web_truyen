@@ -16,17 +16,18 @@ class AdminModel extends Model
 
 
     protected $fillable = [
-        'full_name',
-        'username',
+        'name',
         'email',
-        'phone',
         'password',
+        'phone',
+        'avatar_path',
+        'status',
+        'remember_token',
     ];
 
     protected $hidden = [
         'password',
     ];
-
 
     protected $casts = [
         'password' => 'hashed',

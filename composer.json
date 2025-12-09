@@ -23,12 +23,16 @@
     "autoload": {
         "psr-4": {
             "App\\": "app/",
-            "Database\\Factories\\": "database/factories/",
+            "Shared\\": "Shared/",
+
+            "Database\\Admin\\": "database/Admin/",
+            "Database\\Store\\": "database/Store/",
+            "Database\\User\\": "database/User/",
             "Database\\Seeders\\": "database/seeders/",
 
-            "Modules\\Admin\\": "Modules/Admin/app",
-            "Modules\\User\\": "Modules/User/app",
-            "Modules\\Story\\": "Modules/Story/app"
+            "Modules\\Admin\\": "Modules/Admin/",
+            "Modules\\User\\": "Modules/User/",
+            "Modules\\Story\\": "Modules/Story/"
         }
     },
     "autoload-dev": {

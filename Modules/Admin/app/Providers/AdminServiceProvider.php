@@ -1,19 +1,14 @@
 <?php
 
-namespace Modules\Admin\Providers;
+namespace Modules\Admin\app\Providers;
 
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\ServiceProvider;
 use Nwidart\Modules\Traits\PathNamespace;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
-
-use Modules\Admin\Interfaces\{
-    AdminRepositoryInterface
-};
-use Modules\Admin\Repositories\{
-    AdminRepository
-};
+use Modules\Admin\Repositories\AdminRepository;
+use Modules\Admin\Repositories\Interfaces\AdminRepositoryInterface;
 
 class AdminServiceProvider extends ServiceProvider
 {

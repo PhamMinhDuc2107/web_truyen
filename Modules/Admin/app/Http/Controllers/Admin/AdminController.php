@@ -1,5 +1,5 @@
 <?php
-namespace Modules\Admin\Http\Controllers\Admin;
+namespace Modules\Admin\app\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;

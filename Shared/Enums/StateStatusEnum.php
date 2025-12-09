@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Shared\Enums;
+namespace Shared\Enums;
 
 enum StateStatusEnum: int
 {

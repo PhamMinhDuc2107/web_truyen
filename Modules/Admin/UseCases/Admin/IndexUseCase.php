@@ -6,7 +6,7 @@ use Modules\Admin\Services\AdminService;
 class IndexUseCase
 {
     public function __construct(
-        private AdminService $service,
+        private readonly AdminService $service,
     ) {}
     public function execute(): array
     {

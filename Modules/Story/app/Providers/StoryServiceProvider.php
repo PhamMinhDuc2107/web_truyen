@@ -1,6 +1,6 @@
 <?php
 
-namespace Modules\Story\Providers;
+namespace Modules\Story\app\Providers;
 
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\ServiceProvider;

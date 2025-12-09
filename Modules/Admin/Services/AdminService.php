@@ -2,9 +2,8 @@
 
 namespace Modules\Admin\Services;
 
-use App\Shared\Enums\StateStatusEnum;
+use Modules\Admin\Repositories\Interfaces\AdminRepositoryInterface;
 use Illuminate\Database\Eloquent\Collection;
-use Modules\Admin\Interfaces\AdminRepositoryInterface;
 
 class AdminService
 {
@@ -16,8 +15,6 @@ class AdminService
     }
     public function getAllAdminActive(): ?Collection
     {
-        return $this->adminRepository->findWhere([
-            'deleted_at' => null
-        ]);
+        return $this->adminRepository->getAdminActive();
     }
 }

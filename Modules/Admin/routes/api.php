@@ -1,8 +1,8 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Modules\Admin\Http\Controllers\Admin\AdminController;
+use Modules\Admin\app\Http\Controllers\Admin\AdminController;
 
 Route::middleware(['auth:sanctum'])->prefix('v1')->group(function () {
-    Route::apiResource('admins', AdminController::class)->names('admin');
+    Route::apiResource('admins', AdminController::class)->names('ADMIN_ADMIN_INDEX');
 });

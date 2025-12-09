@@ -1,20 +1,20 @@
 <?php
 
-namespace App\Shared\Repositories;
+namespace Shared\Repositories;
 
-use App\Shared\Interfaces\BaseRepositoryInterface;
-use Illuminate\Database\Eloquent\Model;
 use Illuminate\Container\Container;
-use Illuminate\Database\Eloquent\Collection;
-use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Pagination\LengthAwarePaginator;
+use Shared\Interfaces\BaseRepositoryInterface;
 
 abstract class BaseRepository implements BaseRepositoryInterface
 {
     /**
      * @var Model
      */
-    protected $model;
+    protected Model $model;
 
     public function __construct()
     {
